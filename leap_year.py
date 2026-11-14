@@ -1,9 +1,9 @@
 year = int(input("Enter a year:"))
-if year % 400 == 0 :
-    print("Leap year")
-elif year % 100 == 0 :
-    print("Not a Leap year")
-elif year % 4 == 0 :
-    print("Leap year")
+if year % 400 == 0:
+    print(f"{year} is a Leap year")
+elif year % 100 == 0:
+    print(f"{year} is Not a Leap year")
+elif year % 4 == 0:
+    print(f"{year} is a Leap year")
 else:
-    print("Not a Leap year")
+    print(f"{year} is Not a Leap year")
